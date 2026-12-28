@@ -1,0 +1,78 @@
+[13:59:07] [Render thread/INFO]: Connecting to 163.44.119.155, 25565
+[13:59:10] [Render thread/INFO]: Started 1 worker threads
+[13:59:10] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[13:59:10] [pool-4-thread-13/INFO]: [STDOUT]: Started saving the world in a new thread
+[13:59:10] [Render thread/INFO]: Cleared hot cache
+[13:59:10] [pool-4-thread-13/INFO]: [STDOUT]: World save took 0ms
+[13:59:10] [pool-4-thread-13/INFO]: [STDOUT]: Retrying to load Baritone cache
+[13:59:10] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[13:59:10] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384
+[13:59:10] [Render thread/INFO]: [STDOUT]: Cached world directory: <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[13:59:10] [Render thread/INFO]: [STDOUT]: Would save waypoints to <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\waypoints
+[13:59:10] [pool-4-thread-13/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384
+[13:59:10] [Render thread/INFO]: Loaded 2 advancements
+[13:59:10] [Netty Client IO #5/INFO]: [System] [CHAT] [Meteor] (List2)Possible build located near X8, Y72, Z24 (Block{minecraft:spruce_wall_sign})
+[13:59:21] [Render thread/INFO]: [System] [CHAT] [Meteor] Illegal Boat located near X130.38785619061846, Y62.52326431274413, Z36.515631452371835
+[13:59:36] [Render thread/INFO]: [CHAT] [Baritone] > explore
+[13:59:36] [Render thread/INFO]: [CHAT] [Baritone] Exploring from GoalXZ{x=7,z=23}
+[13:59:36] [pool-4-thread-13/INFO]: [STDOUT]: 826553 movements considered
+[13:59:36] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1522
+[13:59:36] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 39095
+[13:59:36] [pool-4-thread-13/INFO]: [STDOUT]: 204211 nodes per second
+[13:59:36] [pool-4-thread-13/INFO]: [STDOUT]: Path goes for 183.74710882079205 blocks
+[13:59:39] [Render thread/INFO]: [CHAT] [Baritone] > goto 8 72 24
+[13:59:39] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=8,y=72,z=24}
+[13:59:39] [pool-4-thread-13/INFO]: [STDOUT]: 2189970 movements considered
+[13:59:39] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1361
+[13:59:39] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 100910
+[13:59:39] [pool-4-thread-13/INFO]: [STDOUT]: 219754 nodes per second
+[13:59:39] [pool-4-thread-13/INFO]: [STDOUT]: Path goes for 12.529964086141668 blocks
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: 2265625 movements considered
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1328
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 104320
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: 227858 nodes per second
+[13:59:40] [ForkJoinPool.commonPool-worker-6/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[13:59:40] [ForkJoinPool.commonPool-worker-11/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[13:59:40] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[13:59:40] [pool-4-thread-15/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[13:59:40] [ForkJoinPool.commonPool-worker-11/INFO]: [STDOUT]: Saved region successfully
+[13:59:40] [ForkJoinPool.commonPool-worker-6/INFO]: [STDOUT]: Saved region successfully
+[13:59:40] [pool-4-thread-15/INFO]: [STDOUT]: Saved region successfully
+[13:59:40] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saved region successfully
+[13:59:40] [pool-4-thread-15/INFO]: [STDOUT]: World save took 31ms
+[13:59:40] [Render thread/INFO]: Cleared hot cache
+[13:59:40] [Render thread/INFO]: [System] [CHAT] [WorldTools] Started capturing 163.44.119.155_25565...
+[13:59:40] [DefaultDispatcher-worker-2/INFO]: Started caching
+[13:59:40] [DefaultDispatcher-worker-2/INFO]: Saved 7 stats.
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: 2265625 movements considered
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1328
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 104320
+[13:59:40] [pool-4-thread-13/INFO]: [STDOUT]: 188976 nodes per second
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: 2277419 movements considered
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1386
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 104916
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: 229048 nodes per second
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: 2277507 movements considered
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1394
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 104928
+[13:59:41] [pool-4-thread-13/INFO]: [STDOUT]: 227547 nodes per second
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: 2277507 movements considered
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1394
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 104928
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: 251296 nodes per second
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: 2277507 movements considered
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: Open set size: 1394
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: PathNode map size: 104928
+[13:59:42] [pool-4-thread-13/INFO]: [STDOUT]: 212159 nodes per second
+[14:00:44] [Render thread/INFO]: Saving
+[14:00:44] [Render thread/INFO]: Saved in 46 milliseconds.
+[14:00:44] [Render thread/INFO]: Stopping worker threads
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Saved level data.
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Saved favicon.
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Saved capture metadata.
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Zipping <redacted>\saves\163.44.119.155_25565\. to <redacted>\saves\163.44.119.155_25565-1798437645521.zip
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Finished zipping <redacted>\saves\163.44.119.155_25565\. with size 3.9 MB to <redacted>\saves\163.44.119.155_25565-1798437645521.zip with size 2.4 MB
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Canceled caching flow
+[14:00:45] [Render thread/INFO]: [System] [CHAT] [WorldTools] Saved 519 chunks, 297 entities, 1 player and 5 containers in dimension overworld to saves directory 163.44.119.155_25565 (click to open)
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Cleared hot cache
+[14:00:45] [DefaultDispatcher-worker-1/INFO]: Finished caching

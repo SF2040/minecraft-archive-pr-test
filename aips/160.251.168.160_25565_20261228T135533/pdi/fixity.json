@@ -1,0 +1,65 @@
+{
+  "algorithm": "sha256",
+  "content_file": "content/160.251.168.160_25565.zip",
+  "sha256": "8441b96af5e913adb50e399de9f5809a16ded20e2032ba317ccaa11db929313b",
+  "size_bytes": 4881251,
+  "file_count": 11,
+  "content_digest": "7a3030c038019670a895347838df9a77ee614edec6eb67db1940c7a63cf85668",
+  "inventory": [
+    {
+      "path": "WorldTools/Capture Metadata.md",
+      "size": 365,
+      "sha256": "38004f3b6291d1fbf25cd6a35243c57997bacd8c80d32a4ce4cc238791d31c61"
+    },
+    {
+      "path": "entities/r.-1.-1.mca",
+      "size": 90112,
+      "sha256": "337eedaf7d36b88513ab55ec6723bba5b36848c6eb6f9d4cc8e2baf2c957454c"
+    },
+    {
+      "path": "entities/r.-1.0.mca",
+      "size": 139264,
+      "sha256": "faf73664ff6b7ab2ba71920019e66d26f1dc7497a1c73e6dab0b6e012f3cd4ae"
+    },
+    {
+      "path": "entities/r.0.-1.mca",
+      "size": 188416,
+      "sha256": "8a55196764dc7d11b833e937957b6d31f691a00cc0bdbfd8d478957466098d36"
+    },
+    {
+      "path": "entities/r.0.0.mca",
+      "size": 356352,
+      "sha256": "b681c4d760a638383302b88653f259c2f5dfd3bdf1a83d107db106ce72788b9d"
+    },
+    {
+      "path": "level.dat",
+      "size": 1314,
+      "sha256": "ac3043f3e1417c62f296fc57938f3e7204a1c69dc35f762e8bcf99809a080c27"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "size": 1060864,
+      "sha256": "f9c0c4adfd1b9b9fd62d775564a632f247b42fdd1e658346faaf7fbbf3080808"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "size": 1089536,
+      "sha256": "53f6df98ec9cb259c3fca1370d229d10f6542993373f67f759777a3b8e16e1b1"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "size": 1544192,
+      "sha256": "6fc22b4a797fa48f9efe73b6ef22e2d27edcca691cba7f293faf6b60d259b7fd"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "size": 3076096,
+      "sha256": "766856c49657bd49e98eedffa817ef468932f5b3b7dc8071c7421c645eef9760"
+    },
+    {
+      "path": "session.lock",
+      "size": 3,
+      "sha256": "51643361c79ecaef25a8de802de24f570ba25d9c2df1d22d94fade11b4f466cc"
+    }
+  ]
+}

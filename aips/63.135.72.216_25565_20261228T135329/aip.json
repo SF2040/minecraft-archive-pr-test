@@ -1,0 +1,81 @@
+{
+  "schema": "autoarchiver-aip/1",
+  "aip_id": "63.135.72.216_25565_20261228T135329",
+  "created_utc": "2026-12-28T06:08:21.041017+00:00",
+  "qa_status": "complete",
+  "qa_checks": [
+    {
+      "check": "zip_integrity",
+      "ok": true,
+      "detail": "all members readable"
+    },
+    {
+      "check": "level_dat_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "region_data_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "under_github_file_limit",
+      "ok": true,
+      "detail": "3928381 bytes"
+    },
+    {
+      "check": "capture_metadata_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "worldtools_reported_saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no_storage_errors_in_log",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "representation_information": "../../docs/representation_information.md",
+  "files": [
+    {
+      "path": "content/63.135.72.216_25565.zip",
+      "size": 3928381,
+      "sha256": "7c0594d3193d38a85ba3d1609eb4066a346b56c25878871ff80633e55a280a52"
+    },
+    {
+      "path": "pdi/access_rights.json",
+      "size": 599,
+      "sha256": "e82067b24939e7144c6279d0ab41d88eb4c109c78c3f952d145febb668210a43"
+    },
+    {
+      "path": "pdi/context.json",
+      "size": 814,
+      "sha256": "ce9aa563ffc8fab59a5239db1268f895023c60ce248e99eb1b3fd0c5e1c2d6d5"
+    },
+    {
+      "path": "pdi/fixity.json",
+      "size": 2061,
+      "sha256": "f2ca63357e58fb8b686b730bea78b3fb13567a8f16ec330e2b464b96ad5d2820"
+    },
+    {
+      "path": "pdi/provenance.json",
+      "size": 2310,
+      "sha256": "ecc1524a0d547408002fe4a9fb0246a8a29479cff7626841a26c1a5e03193210"
+    },
+    {
+      "path": "pdi/reference.json",
+      "size": 303,
+      "sha256": "c221e076935998b0e7e38975cc05c7ecfb2d9c3cd9bc542df2ded19951dea841"
+    },
+    {
+      "path": "pdi/session_log_excerpt.txt",
+      "size": 32225,
+      "sha256": "98d291f8285317018c23825606475ac5f9e9b55eeb0c0a1ec5444f2163d2e9c6"
+    }
+  ]
+}

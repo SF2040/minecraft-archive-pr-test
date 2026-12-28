@@ -1,0 +1,73 @@
+[14:01:11] [Render thread/INFO]: Connecting to 136.61.117.15, 25565
+[14:01:26] [Render thread/INFO]: Started 1 worker threads
+[14:01:26] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[14:01:26] [Render thread/INFO]: Cleared hot cache
+[14:01:26] [pool-4-thread-16/INFO]: [STDOUT]: Started saving the world in a new thread
+[14:01:26] [ForkJoinPool.commonPool-worker-11/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[14:01:26] [ForkJoinPool.commonPool-worker-6/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[14:01:26] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[14:01:26] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\136.61.117.15_25565\minecraft\overworld_384
+[14:01:26] [Render thread/INFO]: [STDOUT]: Cached world directory: <redacted>\baritone\136.61.117.15_25565\minecraft\overworld_384\cache
+[14:01:26] [Render thread/INFO]: [STDOUT]: Would save waypoints to <redacted>\baritone\136.61.117.15_25565\minecraft\overworld_384\waypoints
+[14:01:26] [ForkJoinPool.commonPool-worker-12/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[14:01:26] [ForkJoinPool.commonPool-worker-6/INFO]: [STDOUT]: Saved region successfully
+[14:01:26] [ForkJoinPool.commonPool-worker-11/INFO]: [STDOUT]: Saved region successfully
+[14:01:26] [pool-4-thread-16/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\163.44.119.155_25565\minecraft\overworld_384\cache
+[14:01:26] [ForkJoinPool.commonPool-worker-12/INFO]: [STDOUT]: Saved region successfully
+[14:01:26] [pool-4-thread-16/INFO]: [STDOUT]: Saved region successfully
+[14:01:26] [pool-4-thread-16/INFO]: [STDOUT]: World save took 70ms
+[14:01:26] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X360, Y74, Z-296 (Block{minecraft:cherry_stairs})
+[14:01:26] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X344, Y74, Z-296 (Block{minecraft:cherry_slab})
+[14:01:26] [Render thread/INFO]: Loaded 2 advancements
+[14:01:26] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X344, Y74, Z-280 (Block{minecraft:cherry_stairs})
+[14:01:27] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X360, Y75, Z-328 (Block{minecraft:cherry_sapling})
+[14:01:27] [pool-4-thread-5/INFO]: [STDOUT]: World save took 0ms
+[14:01:30] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X344, Y72, Z-360 (Block{minecraft:oak_sapling})
+[14:01:32] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (Skybuild)Possible build located near X392, Y318, Z-360
+[14:01:33] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (Skybuild)Possible build located near X440, Y261, Z-296
+[14:01:34] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (Skybuild)Possible build located near X440, Y269, Z-312
+[14:01:35] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (Skybuild)Possible build located near X440, Y318, Z-264
+[14:01:36] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X392, Y88, Z-376 (Block{minecraft:weathered_cut_copper_slab})
+[14:01:36] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (Skybuild)Possible build located near X424, Y317, Z-360
+[14:01:37] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X408, Y88, Z-376 (Block{minecraft:weathered_copper_trapdoor})
+[14:01:40] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (Skybuild)Possible build located near X440, Y317, Z-360
+[14:01:40] [Render thread/INFO]: [CHAT] [Baritone] > goto 360 74 -296
+[14:01:40] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=360,y=74,z=-296}
+[14:01:40] [pool-4-thread-16/INFO]: [STDOUT]: 602037 movements considered
+[14:01:40] [pool-4-thread-16/INFO]: [STDOUT]: Open set size: 714
+[14:01:40] [pool-4-thread-16/INFO]: [STDOUT]: PathNode map size: 28086
+[14:01:40] [pool-4-thread-16/INFO]: [STDOUT]: 242230 nodes per second
+[14:01:41] [Render thread/INFO]: Cleared hot cache
+[14:01:41] [Render thread/INFO]: [System] [CHAT] [WorldTools] Started capturing 136.61.117.15_25565...
+[14:01:41] [DefaultDispatcher-worker-1/INFO]: Started caching
+[14:01:42] [DefaultDispatcher-worker-2/INFO]: Saved 5 stats.
+[14:01:43] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (Skybuild)Possible build located near X440, Y317, Z-376
+[14:01:56] [ForkJoinPool.commonPool-worker-11/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\136.61.117.15_25565\minecraft\overworld_384\cache
+[14:01:56] [pool-4-thread-18/INFO]: [STDOUT]: Saving region 1,-1 to disk <redacted>\baritone\136.61.117.15_25565\minecraft\overworld_384\cache
+[14:01:56] [pool-4-thread-18/INFO]: [STDOUT]: Saved region successfully
+[14:01:56] [ForkJoinPool.commonPool-worker-11/INFO]: [STDOUT]: Saved region successfully
+[14:01:56] [pool-4-thread-18/INFO]: [STDOUT]: World save took 104ms
+[14:01:57] [Netty Client IO #6/INFO]: [System] [CHAT] [Meteor] (List2)Possible build located near X504, Y-14, Z-408 (Block{minecraft:mangrove_wood})
+[14:02:45] [Render thread/INFO]: Saving
+[14:02:45] [Render thread/INFO]: Saved in 38 milliseconds.
+[14:02:45] [Render thread/INFO]: Stopping worker threads
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Saved level data.
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Saved favicon.
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Saved capture metadata.
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Zipping <redacted>\saves\136.61.117.15_25565\. to <redacted>\saves\136.61.117.15_25565-1798437766797.zip
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Finished zipping <redacted>\saves\136.61.117.15_25565\. with size 4.2 MB to <redacted>\saves\136.61.117.15_25565-1798437766797.zip with size 2.9 MB
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Canceled caching flow
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Cleared hot cache
+[14:02:46] [DefaultDispatcher-worker-1/INFO]: Finished caching
+[14:02:46] [Render thread/INFO]: [System] [CHAT] [WorldTools] Saved 546 chunks, 282 entities and 1 player in dimension overworld to saves directory 136.61.117.15_25565 (click to open)
+[14:03:43] [pool-4-thread-7/INFO]: [STDOUT]: World save took 1ms
+[14:03:43] [pool-4-thread-7/INFO]: [STDOUT]: mc.world unloaded unnoticed! Unloading Baritone cache now.
+[14:03:43] [pool-4-thread-19/INFO]: [STDOUT]: Started saving the world in a new thread
+[14:03:43] [pool-4-thread-19/INFO]: [STDOUT]: Saving region 1,-1 to disk <redacted>\baritone\136.61.117.15_25565\minecraft\overworld_384\cache
+[14:03:43] [ForkJoinPool.commonPool-worker-13/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\136.61.117.15_25565\minecraft\overworld_384\cache
+[14:03:43] [pool-4-thread-19/INFO]: [STDOUT]: Saved region successfully
+[14:03:43] [ForkJoinPool.commonPool-worker-13/INFO]: [STDOUT]: Saved region successfully
+[14:03:43] [pool-4-thread-19/INFO]: [STDOUT]: World save took 108ms
+[14:05:33] [pool-4-thread-10/INFO]: [STDOUT]: World save took 0ms
+[14:07:41] [pool-4-thread-2/INFO]: [STDOUT]: World save took 1ms
+[14:07:49] [pool-4-thread-12/INFO]: [STDOUT]: World save took 0ms

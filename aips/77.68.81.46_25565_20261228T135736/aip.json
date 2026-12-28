@@ -1,0 +1,81 @@
+{
+  "schema": "autoarchiver-aip/1",
+  "aip_id": "77.68.81.46_25565_20261228T135736",
+  "created_utc": "2026-12-28T06:08:21.041017+00:00",
+  "qa_status": "complete",
+  "qa_checks": [
+    {
+      "check": "zip_integrity",
+      "ok": true,
+      "detail": "all members readable"
+    },
+    {
+      "check": "level_dat_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "region_data_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "under_github_file_limit",
+      "ok": true,
+      "detail": "3120527 bytes"
+    },
+    {
+      "check": "capture_metadata_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "worldtools_reported_saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no_storage_errors_in_log",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "representation_information": "../../docs/representation_information.md",
+  "files": [
+    {
+      "path": "content/77.68.81.46_25565.zip",
+      "size": 3120527,
+      "sha256": "14b54062e9e84ae8c877049913741ab81c5fad5594dfc9bb4566f731c2b860f8"
+    },
+    {
+      "path": "pdi/access_rights.json",
+      "size": 599,
+      "sha256": "e82067b24939e7144c6279d0ab41d88eb4c109c78c3f952d145febb668210a43"
+    },
+    {
+      "path": "pdi/context.json",
+      "size": 4056,
+      "sha256": "164a430650306aead7b0717bb3eedf7cd8b3f1d39c6d3bb11f69bcc1d9a868e8"
+    },
+    {
+      "path": "pdi/fixity.json",
+      "size": 2059,
+      "sha256": "f0cf11771bbcb24d964801441b7fcba539f51b6c3919640af91b09df684da32a"
+    },
+    {
+      "path": "pdi/provenance.json",
+      "size": 2300,
+      "sha256": "8e242b6ccfef28119bf3d4e2227c051415b3cc7667270f46c7d14cabd8302f06"
+    },
+    {
+      "path": "pdi/reference.json",
+      "size": 297,
+      "sha256": "43eca1730b85e5e22707ea4eb2e877123e154921349485fe9028e13cf91a4562"
+    },
+    {
+      "path": "pdi/session_log_excerpt.txt",
+      "size": 10738,
+      "sha256": "4cf1de220b0dd9548ccadbeab313f472a950f849daef0ea844a355ade370b162"
+    }
+  ]
+}

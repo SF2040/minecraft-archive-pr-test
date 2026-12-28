@@ -1,0 +1,81 @@
+{
+  "schema": "autoarchiver-aip/1",
+  "aip_id": "160.251.168.160_25565_20261228T135533",
+  "created_utc": "2026-12-28T06:08:21.041017+00:00",
+  "qa_status": "complete",
+  "qa_checks": [
+    {
+      "check": "zip_integrity",
+      "ok": true,
+      "detail": "all members readable"
+    },
+    {
+      "check": "level_dat_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "region_data_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "under_github_file_limit",
+      "ok": true,
+      "detail": "4881251 bytes"
+    },
+    {
+      "check": "capture_metadata_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "worldtools_reported_saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no_storage_errors_in_log",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "representation_information": "../../docs/representation_information.md",
+  "files": [
+    {
+      "path": "content/160.251.168.160_25565.zip",
+      "size": 4881251,
+      "sha256": "8441b96af5e913adb50e399de9f5809a16ded20e2032ba317ccaa11db929313b"
+    },
+    {
+      "path": "pdi/access_rights.json",
+      "size": 599,
+      "sha256": "e82067b24939e7144c6279d0ab41d88eb4c109c78c3f952d145febb668210a43"
+    },
+    {
+      "path": "pdi/context.json",
+      "size": 516,
+      "sha256": "75114c90d84555eab6fc0990e4a0546ee513753e62e79f57075cf77db404fd5f"
+    },
+    {
+      "path": "pdi/fixity.json",
+      "size": 2066,
+      "sha256": "bdd6bf8e4517a88a3bc64799d6f6eea262c35655db62bfefa7f7bc7b2382f745"
+    },
+    {
+      "path": "pdi/provenance.json",
+      "size": 2332,
+      "sha256": "858d539e69edfdfb26b90e37e295f04cbe8c140a3e7e2c624cc05b30e8fbeecd"
+    },
+    {
+      "path": "pdi/reference.json",
+      "size": 309,
+      "sha256": "5f006edb6e520d8100eb6d01a108166d7f6d89b8169a8eca3bdf1ca8b933e69b"
+    },
+    {
+      "path": "pdi/session_log_excerpt.txt",
+      "size": 6818,
+      "sha256": "2784a919f1de93298bf1f8b8a24dc3f00991974d05c3f32ed67725d7fd89bafe"
+    }
+  ]
+}

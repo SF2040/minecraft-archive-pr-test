@@ -1,0 +1,9 @@
+{
+  "aip_id": "160.251.168.160_25565_20261228T135533",
+  "server_ip": "160.251.168.160",
+  "server_port": 25565,
+  "folder_name": "160.251.168.160_25565",
+  "captured_local": "2026-12-28T13:55:33",
+  "captured_utc": "2026-12-28T05:56:38.580000+00:00",
+  "time_source": "archival_log+minecraft_log"
+}
