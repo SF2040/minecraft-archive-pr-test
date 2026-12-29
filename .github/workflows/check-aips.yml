@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: SF2040/minecraft-server-archive
-          ref: 24-let-contributors-submit-aips-by-pull-request-label
+          ref: dev
           path: tools
           persist-credentials: false
       - uses: actions/setup-python@v5
