@@ -1,0 +1,1061 @@
+[00:14:19] [Render thread/INFO]: Connecting to 127.0.0.1, 25568
+[00:14:35] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Started saving the world in a new thread
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,0 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,1 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,2 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,3 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,4 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,5 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,0 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,1 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,2 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [Render thread/INFO]: connection tee installed on the play connection
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,3 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-9 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,4 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,5 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,6 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-8 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,7 because it was cached 60 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-7 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-6 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,0 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-5 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-2 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-9 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,1 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-8 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,2 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-7 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,3 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-6 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,4 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-5 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,5 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,6 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,7 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-2 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,8 because it was cached 60 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,0 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-9 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-8 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-7 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,1 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-6 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-5 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,2 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-4 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,3 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-2 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,4 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,5 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,6 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-8 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,7 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-7 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,8 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-6 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,0 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-5 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,1 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-4 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-3 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,2 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-2 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,3 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,4 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,5 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-1 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,6 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,7 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,8 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,9 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,0 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-8 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,1 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,2 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,3 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [Render thread/INFO]: Loaded 41 advancements
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-7 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,4 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-6 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-5 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,5 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-4 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,6 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-3 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,7 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-2 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,8 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-1 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-9 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,0 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-8 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,1 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-7 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,2 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-6 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,3 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-5 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-4 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,4 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,5 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,6 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-3 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,7 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-2 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,8 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-1 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-8 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,0 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-7 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-6 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,2 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-5 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-4 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-3 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,5 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,6 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-2 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,7 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-1 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,8 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-8 because it was cached 60 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,9 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-7 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,0 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-6 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-5 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,2 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-4 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-3 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-2 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,5 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-1 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,6 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-7 because it was cached 60 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-6 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,7 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-5 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-4 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,8 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-3 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,9 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-2 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-1 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-5 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-4 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-3 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-2 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-1 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-5 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-4 because it was cached 166 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-3 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-2 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-1 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-5 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-4 because it was cached 167 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-3 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-2 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-1 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 12,-5 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 12,-4 because it was cached 165 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Saved region successfully
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 12,-3 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 12,-2 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-5 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 12,-1 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-4 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 13,-5 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-3 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 13,-4 because it was cached 164 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-2 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 13,-3 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-1 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 13,-2 because it was cached 170 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-7 because it was cached 60 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 13,-1 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-6 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 14,-5 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-5 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 14,-4 because it was cached 163 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-4 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 14,-3 because it was cached 168 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-3 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 14,-2 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-2 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 14,-1 because it was cached 172 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-1 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 15,-5 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-8 because it was cached 60 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 15,-4 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-7 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 15,-3 because it was cached 163 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-6 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 15,-2 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-5 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 15,-1 because it was cached 170 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-4 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 16,-4 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-3 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 16,-3 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-2 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 16,-2 because it was cached 168 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-1 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 16,-1 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 17,-4 because it was cached 158 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-8 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 17,-3 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 17,-2 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-7 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 17,-1 because it was cached 168 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,0 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-6 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 18,-3 because it was cached 158 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-5 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,2 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-4 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 18,-2 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-3 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 18,-1 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-2 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,5 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-1 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 19,-1 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,6 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-9 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,7 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-8 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,8 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-7 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 0,9 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-6 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,0 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-5 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-4 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,2 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-3 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-2 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,5 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-1 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,6 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-8 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,7 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-7 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,8 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-6 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 1,9 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-5 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,0 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Saved region successfully
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-4 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-3 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,2 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-2 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,5 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-1 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,6 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,7 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,8 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-8 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,9 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-7 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,10 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 2,11 because it was cached 158 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-6 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,0 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-5 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-4 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,1 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-3 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,2 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-2 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-1 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-9 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-8 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,3 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-7 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,4 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-6 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-5 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-4 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,5 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,6 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-2 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,7 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,8 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-9 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,10 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-8 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-7 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,11 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-6 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 3,12 because it was cached 158 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-5 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,0 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-4 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,1 because it was cached 74 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-3 because it was cached 75 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,2 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-2 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,3 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,4 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-1 because it was cached 76 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,5 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,6 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,7 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,8 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,9 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,10 because it was cached 164 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,11 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 4,12 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,0 because it was cached 73 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,1 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: Saved region successfully
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,2 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,3 because it was cached 72 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,4 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,5 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,6 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,7 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,8 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,9 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,10 because it was cached 166 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,11 because it was cached 163 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,12 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 5,13 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,0 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,1 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,2 because it was cached 71 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,3 because it was cached 70 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,4 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,5 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,6 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,7 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,8 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,9 because it was cached 176 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,10 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,11 because it was cached 165 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,12 because it was cached 163 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 6,13 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,0 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,1 because it was cached 69 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,2 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,3 because it was cached 68 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,4 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,5 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,6 because it was cached 63 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,7 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,8 because it was cached 60 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,9 because it was cached 181 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,10 because it was cached 176 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,11 because it was cached 170 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,12 because it was cached 164 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 7,13 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,0 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,1 because it was cached 67 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,2 because it was cached 66 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,3 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,4 because it was cached 65 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,5 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,6 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,7 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,8 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,9 because it was cached 182 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,10 because it was cached 180 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,11 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,12 because it was cached 165 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 8,13 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,0 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,1 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,2 because it was cached 64 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,3 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,4 because it was cached 62 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,5 because it was cached 61 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,6 because it was cached 185 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,7 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,8 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,9 because it was cached 183 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,10 because it was cached 181 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,11 because it was cached 176 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,12 because it was cached 165 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 9,13 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,0 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,1 because it was cached 180 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,2 because it was cached 180 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,3 because it was cached 183 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,4 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,5 because it was cached 185 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,6 because it was cached 185 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,7 because it was cached 156 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,8 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,9 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,10 because it was cached 182 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,11 because it was cached 176 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,12 because it was cached 170 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 10,13 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,0 because it was cached 177 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,1 because it was cached 179 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,2 because it was cached 180 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,3 because it was cached 183 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,4 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,5 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,6 because it was cached 185 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,7 because it was cached 185 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,8 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,9 because it was cached 183 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,10 because it was cached 177 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,11 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,12 because it was cached 172 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 11,13 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,0 because it was cached 177 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,1 because it was cached 179 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,2 because it was cached 179 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,3 because it was cached 182 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,4 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,5 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,6 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,7 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,8 because it was cached 184 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,9 because it was cached 182 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,10 because it was cached 177 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,11 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,12 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 12,13 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,0 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,1 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,2 because it was cached 179 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,3 because it was cached 179 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,4 because it was cached 182 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,5 because it was cached 183 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,6 because it was cached 183 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,7 because it was cached 183 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,8 because it was cached 182 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,9 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,10 because it was cached 176 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,11 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,12 because it was cached 164 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 13,13 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,0 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,1 because it was cached 176 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,2 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,3 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,4 because it was cached 179 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,5 because it was cached 179 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,6 because it was cached 181 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,7 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,8 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,9 because it was cached 176 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,10 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,11 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,12 because it was cached 163 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 14,13 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,0 because it was cached 172 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,1 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,2 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,3 because it was cached 177 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,4 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,5 because it was cached 178 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,6 because it was cached 177 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,7 because it was cached 177 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,8 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,9 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,10 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,11 because it was cached 163 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,12 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 15,13 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,0 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,1 because it was cached 172 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,2 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,3 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,4 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,5 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,6 because it was cached 175 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,7 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,8 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,9 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,10 because it was cached 170 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,11 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 16,12 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,0 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,1 because it was cached 170 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,2 because it was cached 172 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,3 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,4 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,5 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,6 because it was cached 174 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,7 because it was cached 173 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,8 because it was cached 172 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,9 because it was cached 168 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,10 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,11 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 17,12 because it was cached 158 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,0 because it was cached 163 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,1 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,2 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,3 because it was cached 169 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,4 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,5 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,6 because it was cached 171 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,7 because it was cached 168 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,8 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,9 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,10 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 18,11 because it was cached 158 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,0 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,1 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,2 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,3 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,4 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,5 because it was cached 162 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,6 because it was cached 161 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,7 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,8 because it was cached 160 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Removing chunk 19,9 because it was cached 159 seconds ago, and max age is 0
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:14:35] [ForkJoinPool.commonPool-worker-9/INFO]: [STDOUT]: Saved region successfully
+[00:14:35] [pool-4-thread-4/INFO]: [STDOUT]: World save took 43ms
+[00:14:35] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y72, Z24 (Block{minecraft:cherry_slab})
+[00:14:35] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y64, Z8 (Block{minecraft:cherry_fence})
+[00:14:36] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-8, Y66, Z-8 (Block{minecraft:quartz_bricks})
+[00:14:36] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (Open Portal)Possible build located near X8, Y65, Z-8
+[00:14:36] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (Bubble Column)Possible build located near X24, Y66, Z56
+[00:14:37] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-8, Y116, Z72 (Block{minecraft:cherry_planks})
+[00:14:37] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y69, Z-24 (Block{minecraft:cherry_fence})
+[00:14:38] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y90, Z72 (Block{minecraft:cherry_planks})
+[00:14:38] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y113, Z72 (Block{minecraft:cherry_planks})
+[00:14:38] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X40, Y109, Z56 (Block{minecraft:cherry_planks})
+[00:14:39] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y69, Z-24 (Block{minecraft:cherry_slab})
+[00:14:40] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X56, Y111, Z24 (Block{minecraft:cherry_planks})
+[00:14:40] [Render thread/INFO]: Downloading 77.68.81.46_25565_20261230T001436.
+[00:14:40] [Render thread/INFO]: [System] [CHAT] Downloading 77.68.81.46_25565_20261230T001436.
+[00:14:40] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-24, Y127, Z88 (Block{minecraft:cherry_planks})
+[00:14:41] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X56, Y99, Z40 (Block{minecraft:cherry_planks})
+[00:14:41] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X40, Y117, Z72 (Block{minecraft:cherry_fence})
+[00:14:41] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X56, Y103, Z56 (Block{minecraft:cherry_planks})
+[00:14:42] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-72, Y-20, Z56 (Block{minecraft:cherry_planks})
+[00:14:43] [Render thread/INFO]: [CHAT] [Baritone] > goto 8 72 24
+[00:14:43] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=8,y=72,z=24}
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: 752103 movements considered
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 15589
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 49781
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: 171819 nodes per second
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 14.035668847618199 blocks
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: 613858 movements considered
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 13124
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 41032
+[00:14:43] [pool-4-thread-4/INFO]: [STDOUT]: 191150 nodes per second
+[00:14:44] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X40, Y130, Z88 (Block{minecraft:cherry_planks})
+[00:14:44] [pool-4-thread-4/INFO]: [STDOUT]: 724207 movements considered
+[00:14:44] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 15015
+[00:14:44] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 47939
+[00:14:44] [pool-4-thread-4/INFO]: [STDOUT]: 197149 nodes per second
+[00:14:44] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X56, Y134, Z72 (Block{minecraft:cherry_planks})
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 724228 movements considered
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 15014
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 47939
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 148310 nodes per second
+[00:14:45] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X72, Y105, Z40 (Block{minecraft:cherry_planks})
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 726879 movements considered
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 15062
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 48107
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 161985 nodes per second
+[00:14:45] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y74, Z-56 (Block{minecraft:pink_stained_glass})
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 979744 movements considered
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 19246
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 63785
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 173303 nodes per second
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 980888 movements considered
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 19227
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 63818
+[00:14:45] [pool-4-thread-4/INFO]: [STDOUT]: 158686 nodes per second
+[00:14:45] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y84, Z104 (Block{minecraft:cherry_fence})
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: 1188759 movements considered
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 22947
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 76989
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: 145665 nodes per second
+[00:14:46] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X72, Y132, Z72 (Block{minecraft:cherry_planks})
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: 1221852 movements considered
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 23462
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 79008
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: 165808 nodes per second
+[00:14:46] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y68, Z-56 (Block{minecraft:pink_stained_glass})
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: 1351140 movements considered
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 25471
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 86892
+[00:14:46] [pool-4-thread-4/INFO]: [STDOUT]: 179593 nodes per second
+[00:14:47] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X88, Y119, Z56 (Block{minecraft:cherry_planks})
+[00:14:47] [pool-4-thread-4/INFO]: [STDOUT]: 1842462 movements considered
+[00:14:47] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 32919
+[00:14:47] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 116675
+[00:14:47] [pool-4-thread-4/INFO]: [STDOUT]: 147457 nodes per second
+[00:14:47] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X72, Y122, Z88 (Block{minecraft:cherry_planks})
+[00:14:48] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y76, Z-72 (Block{minecraft:cherry_sign})
+[00:14:48] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-8, Y74, Z-72 (Block{minecraft:pink_stained_glass})
+[00:14:48] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y78, Z-72 (Block{minecraft:pink_stained_glass})
+[00:14:49] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-88, Y-20, Z56 (Block{minecraft:cherry_planks})
+[00:14:51] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y74, Z-88 (Block{minecraft:pink_stained_glass})
+[00:14:51] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y70, Z-88 (Block{minecraft:cherry_sign})
+[00:14:52] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X-8, Y73, Z-88 (Block{minecraft:pink_stained_glass})
+[00:14:54] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X40, Y74, Z-88 (Block{minecraft:pink_stained_glass})
+[00:14:56] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y66, Z-104 (Block{minecraft:cherry_fence})
+[00:14:57] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y66, Z-104 (Block{minecraft:cherry_fence})
+[00:15:05] [Netty Client IO #3/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X152, Y110, Z72 (Block{minecraft:cherry_door})
+[00:15:10] [Render thread/INFO]: Loaded 41 advancements
+[00:15:45] [Render thread/INFO]: [CHAT] [Baritone] > explore
+[00:15:45] [Render thread/INFO]: [CHAT] [Baritone] Exploring from GoalXZ{x=6,z=24}
+[00:15:45] [pool-4-thread-4/INFO]: [STDOUT]: 287070 movements considered
+[00:15:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 13671
+[00:15:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 26724
+[00:15:45] [pool-4-thread-4/INFO]: [STDOUT]: 296659 nodes per second
+[00:15:45] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 153.06534552275377 blocks
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: 103251 movements considered
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 5931
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 10628
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: 313133 nodes per second
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 141.61214637170076 blocks
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: 96431 movements considered
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 5559
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 9946
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: 365583 nodes per second
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 141.61214637170076 blocks
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: 433796 movements considered
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 16090
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 35812
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: 232023 nodes per second
+[00:15:48] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 156.00320509528 blocks
+[00:15:51] [pool-4-thread-4/INFO]: [STDOUT]: 479814 movements considered
+[00:15:51] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 12612
+[00:15:51] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 34426
+[00:15:51] [pool-4-thread-4/INFO]: [STDOUT]: 283298 nodes per second
+[00:15:51] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 140.12851244482687 blocks
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -9,0 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-8 because it was cached 50 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -9,-4 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -9,1 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -9,-3 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -9,2 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-7 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -9,-2 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -9,3 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -9,-1 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-6 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -9,4 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -8,-6 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-5 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -9,5 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -8,-5 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -9,6 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-4 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -8,-4 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-3 because it was cached 71 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -8,-3 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-2 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -8,-2 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,0 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 0,-1 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -8,-1 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,1 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-8 because it was cached 50 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-7 because it was cached 55 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-6 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,2 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -7,-7 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -7,-6 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -7,-5 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-5 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,3 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -7,-4 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-4 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -7,-3 because it was cached 55 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-3 because it was cached 70 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -7,-2 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,4 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-2 because it was cached 73 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -7,-1 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,5 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 1,-1 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-8 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -6,-7 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-7 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,6 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-6 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,7 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -6,-6 because it was cached 48 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,0 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-5 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,1 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -8,8 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-4 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -6,-5 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,0 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -6,-4 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,1 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -6,-3 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -6,-2 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,2 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-3 because it was cached 69 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,2 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -6,-1 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,3 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-2 because it was cached 71 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,4 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 2,-1 because it was cached 74 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-8 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-8 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,3 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-7 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-7 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,4 because it was cached 74 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,5 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-6 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-6 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,6 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,5 because it was cached 72 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,7 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-5 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-5 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,8 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-4 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -7,9 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-3 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,6 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,0 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-4 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,1 because it was cached 68 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,2 because it was cached 68 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-3 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-2 because it was cached 69 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-2 because it was cached 69 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -5,-1 because it was cached 70 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,3 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-8 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,4 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-7 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 3,-1 because it was cached 70 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-6 because it was cached 55 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-8 because it was cached 46 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,7 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-7 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,5 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-5 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-6 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,6 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-5 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,7 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,8 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-4 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-4 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,8 because it was cached 48 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-3 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-3 because it was cached 68 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,9 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -6,9 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-2 because it was cached 71 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 0,10 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,0 because it was cached 72 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-2 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -4,-1 because it was cached 73 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,0 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 4,-1 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-8 because it was cached 46 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,1 because it was cached 73 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,1 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,2 because it was cached 72 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-7 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,3 because it was cached 70 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-6 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,2 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-5 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-8 because it was cached 44 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,3 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,4 because it was cached 69 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-4 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-7 because it was cached 48 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,4 because it was cached 74 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-3 because it was cached 70 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-6 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,5 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,5 because it was cached 70 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,6 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,6 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,7 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,7 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-5 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,8 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-4 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,9 because it was cached 55 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-2 because it was cached 73 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 1,10 because it was cached 50 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -3,-1 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-8 because it was cached 48 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-3 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,8 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-7 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,0 because it was cached 74 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,1 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,9 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,2 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-2 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-6 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -5,10 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-5 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-4 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 5,-1 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,0 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-8 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,3 because it was cached 74 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-3 because it was cached 72 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,1 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-7 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-2 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,2 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,4 because it was cached 71 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -2,-1 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-6 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-8 because it was cached 50 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,3 because it was cached 74 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-5 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,5 because it was cached 68 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,4 because it was cached 71 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,6 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-7 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,5 because it was cached 69 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-4 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,6 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-6 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-3 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,7 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-5 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,7 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-2 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,8 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 6,-1 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,8 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-4 because it was cached 69 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,9 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-3 because it was cached 73 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 2,10 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-8 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,9 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-7 because it was cached 44 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,0 because it was cached 72 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -4,10 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-2 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,0 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,1 because it was cached 72 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Removing chunk -1,-1 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-6 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,2 because it was cached 71 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,1 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,3 because it was cached 71 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-5 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,2 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,4 because it was cached 68 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-4 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,3 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,4 because it was cached 74 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,5 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-3 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,5 because it was cached 70 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,6 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,6 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-2 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,7 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 7,-1 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,7 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,8 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-7 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,8 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-6 because it was cached 44 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,9 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 3,10 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-5 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,9 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,0 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -3,10 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-8/INFO]: [STDOUT]: Saved region successfully
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,0 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-4 because it was cached 48 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,1 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,1 because it was cached 68 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-3 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-2 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,2 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,2 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 8,-1 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,3 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-6 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,3 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,4 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-5 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,5 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,4 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-4 because it was cached 44 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,6 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-3 because it was cached 46 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,5 because it was cached 72 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,7 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,6 because it was cached 67 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-2 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,8 because it was cached 55 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,7 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 9,-1 because it was cached 48 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,8 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,9 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-5 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 4,10 because it was cached 46 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-4 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,9 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,0 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-3 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -2,10 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-2 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,1 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,0 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 10,-1 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,1 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,2 because it was cached 66 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-4 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,2 because it was cached 77 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,3 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-3 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,4 because it was cached 65 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,3 because it was cached 76 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,5 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-2 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,4 because it was cached 75 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,6 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Removing chunk 11,-1 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,7 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,5 because it was cached 73 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,8 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,6 because it was cached 68 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,9 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,7 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 5,10 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,8 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,0 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,9 because it was cached 55 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,1 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Removing chunk -1,10 because it was cached 50 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,2 because it was cached 64 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,3 because it was cached 63 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Saving region -1,0 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,4 because it was cached 62 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-7/INFO]: [STDOUT]: Saved region successfully
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,5 because it was cached 59 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,6 because it was cached 57 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,7 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,8 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,9 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 6,10 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,0 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,1 because it was cached 61 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,2 because it was cached 60 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,3 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,4 because it was cached 58 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,5 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: Saved region successfully
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,6 because it was cached 52 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,7 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,8 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,9 because it was cached 44 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 7,10 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,0 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,1 because it was cached 56 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,2 because it was cached 55 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,3 because it was cached 54 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,4 because it was cached 53 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,5 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,6 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,7 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,8 because it was cached 44 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 8,9 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,0 because it was cached 50 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,1 because it was cached 51 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,2 because it was cached 50 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,3 because it was cached 49 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,4 because it was cached 47 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,5 because it was cached 46 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,6 because it was cached 45 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,7 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 9,8 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,0 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,1 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,2 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,3 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,4 because it was cached 4 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,5 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,6 because it was cached 3 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 10,7 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 11,0 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 11,1 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 11,2 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 11,3 because it was cached 1 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 11,4 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 11,5 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Removing chunk 11,6 because it was cached 0 seconds ago, and max age is 0
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saving region 0,0 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:15:53] [ForkJoinPool.commonPool-worker-10/INFO]: [STDOUT]: Saved region successfully
+[00:15:53] [pool-4-thread-2/INFO]: [STDOUT]: World save took 16ms
+[00:16:11] [Render thread/INFO]: Loaded 51 advancements
+[00:16:13] [Render thread/INFO]: Loaded 51 advancements
+[00:16:15] [Render thread/WARN]: Unable to play empty soundEvent: minecraft:entity.salmon.ambient
+[00:16:48] [Render thread/INFO]: Saving...
+[00:16:48] [Render thread/INFO]: [System] [CHAT] Saving...
+[00:16:48] [Render thread/INFO]: entity capture: received 340 spawn packets; wrote 323 reconstructed roots (+0 nested passengers); dropped 0 uncaptured + 0 sink-refused + 0 create-fail + 0 encode-fail + 0 flush-loss + 0 abandoned by a failed drain + 0 held for another dimension; primed 33 written (1 sink-refused, 0 encode-fail, 0 flush-loss); left out 1 killed + 0 ended projectiles + 3 picked up + 0 picked up late + 0 at a hopper + 0 merged into a stack + 0 despawning mobs out of view during a stay; 13 not written as a root (reload/id-reuse churn, not loss); 0 skipped at the entity memory budget (lost)
+[00:16:48] [Render thread/INFO]: entity removal rules: polled 697 stream events, 0 failed, 0 hopper checks given up, 0 cart waits given up, 0 stacks restored, in 10 ms
+[00:16:48] [Render thread/INFO]: entity store: peak 165 copies, 13 replaced by a newer record; keep-hot pass 0.02 ms mean and 10.81 ms worst over 2562 ticks; 439 MB of heap in use of 2048 MB
+[00:16:48] [Render thread/INFO]: finish: the live client state was read 2 ms in, the entity drain and flush finished 11 ms in
+[00:16:49] [wdl-save-writer/INFO]: ran the finalize: the level.dat write took 13 ms and the remaining steps 39 ms
+[00:16:49] [Render thread/INFO]: Downloaded 77.68.81.46_25565_20261230T001436: chunks 447, entities 357, containers 0 in 2:08.
+[00:16:49] [Render thread/INFO]: [System] [CHAT] Downloaded 77.68.81.46_25565_20261230T001436: chunks 447, entities 357, containers 0 in 2:08.
+[00:16:49] [Render thread/INFO]: Saved to 77.68.81.46_25565_20261230T001436. (click to open save folder) <<redacted>\saves\77.68.81.46_25565_20261230T001436>
+[00:16:49] [Render thread/INFO]: [System] [CHAT] Saved to 77.68.81.46_25565_20261230T001436. (click to open save folder)
+[00:16:49] [Render thread/INFO]: saved 447 chunks (447 new, 0 re-captured, 0 failed), 142 entity-chunks (0 failed, 0 carried forward on re-flush, 0 recovered from an earlier download), 0 containers, 0 lecterns, 0 villager trades (0 client-invented trade lists dropped) to 77.68.81.46_25565_20261230T001436
+[00:16:49] [Render thread/INFO]: counted capture losses for 77.68.81.46_25565_20261230T001436: 0 chunk captures, 0 maps, 0 map remaps, 0 idcounts, 0 map manifest, 0 block containers, 0 entity containers, 0 container vehicles, 0 villager trades, 0 predicted interactions, 0 structural entities, 0 skipped entities, 0 resumed mounts, 0 player records, 0 finish steps
+[00:16:52] [Netty Client IO #3/ERROR]: Negative index in crash report handler (13/21)
+[00:16:52] [Render thread/INFO]: Saving
+[00:16:52] [Render thread/INFO]: Saved in 65 milliseconds.
+[00:16:52] [Render thread/WARN]: Client disconnected with reason: Internal Exception: java.net.SocketException: Connection reset

@@ -1,0 +1,14 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[00:11:31] [Netty Client IO #2/INFO]: [System] [CHAT] [Meteor] (List3)Possible build located near X168, Y36, Z56 (Block{minecraft:brewing_stand})",
+  "coordinates": {
+    "x": 168,
+    "y": 36,
+    "z": 56
+  },
+  "meteor_messages_during_visit": [
+    "[00:11:31] (List3)Possible build located near X168, Y36, Z56 (Block{minecraft:brewing_stand})"
+  ],
+  "country": "JP",
+  "minecraft_version_reported": "1.21.4"
+}

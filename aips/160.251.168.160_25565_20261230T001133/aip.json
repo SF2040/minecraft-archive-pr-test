@@ -1,0 +1,86 @@
+{
+  "schema": "autoarchiver-aip/2",
+  "aip_id": "160.251.168.160_25565_20261230T001133",
+  "created_utc": "2026-12-29T16:35:59.926119+00:00",
+  "qa_status": "complete",
+  "qa_checks": [
+    {
+      "check": "zip_integrity",
+      "ok": true,
+      "detail": "all members readable"
+    },
+    {
+      "check": "level_dat_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "region_data_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "under_github_file_limit",
+      "ok": true,
+      "detail": "2911366 bytes"
+    },
+    {
+      "check": "capture_metadata_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "download_reported_saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "no_failed_chunks_in_log",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "mod_reported_no_losses",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "representation_information": "../../docs/representation_information.md",
+  "files": [
+    {
+      "path": "content/160.251.168.160_25565.zip",
+      "size": 2911366,
+      "sha256": "4ae1465508e5ed2674b42ce195be5e43d2437fe83075f71659711fb3103d2e2c"
+    },
+    {
+      "path": "pdi/access_rights.json",
+      "size": 599,
+      "sha256": "e82067b24939e7144c6279d0ab41d88eb4c109c78c3f952d145febb668210a43"
+    },
+    {
+      "path": "pdi/context.json",
+      "size": 510,
+      "sha256": "8ad1aa4883279be42f9f7c57fc1c6a4428e433cbb1b9f3f88e2690ce871d4b84"
+    },
+    {
+      "path": "pdi/fixity.json",
+      "size": 2351,
+      "sha256": "970b386cd3c8c49494872c590d0d65174d036b0f0f65f475873bc6303855813a"
+    },
+    {
+      "path": "pdi/provenance.json",
+      "size": 2770,
+      "sha256": "0604f9bf8d51d2dcaf1143f8cd6c8561b5970d05685902c0e0e8b9a25a82b99c"
+    },
+    {
+      "path": "pdi/reference.json",
+      "size": 298,
+      "sha256": "9e84d18af56c1e2a656f08eb86f5bc60921847a3bbebc26d59a74d07f33ef95d"
+    },
+    {
+      "path": "pdi/session_log_excerpt.txt",
+      "size": 98268,
+      "sha256": "c3fd714496a4ea30191ace4f5dca6085be7585ddd940deda0121bb186e86fae9"
+    }
+  ]
+}
