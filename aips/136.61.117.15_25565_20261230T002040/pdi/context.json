@@ -1,0 +1,25 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[00:20:40] [Netty Client IO #5/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X360, Y74, Z-296 (Block{minecraft:cherry_stairs})",
+  "coordinates": {
+    "x": 360,
+    "y": 74,
+    "z": -296
+  },
+  "meteor_messages_during_visit": [
+    "[00:20:40] (List1)Possible build located near X360, Y74, Z-296 (Block{minecraft:cherry_stairs})",
+    "[00:20:40] (List1)Possible build located near X344, Y74, Z-296 (Block{minecraft:cherry_slab})",
+    "[00:20:41] (Skybuild)Possible build located near X376, Y261, Z-264",
+    "[00:20:45] (Skybuild)Possible build located near X376, Y261, Z-360",
+    "[00:20:47] (Skybuild)Possible build located near X392, Y318, Z-360",
+    "[00:20:48] (Skybuild)Possible build located near X440, Y261, Z-296",
+    "[00:20:49] (Skybuild)Possible build located near X440, Y269, Z-312",
+    "[00:20:50] (Skybuild)Possible build located near X440, Y318, Z-264",
+    "[00:20:50] (Skybuild)Possible build located near X424, Y317, Z-360",
+    "[00:20:51] (List1)Possible build located near X408, Y88, Z-376 (Block{minecraft:weathered_copper_trapdoor})",
+    "[00:20:54] (Skybuild)Possible build located near X440, Y317, Z-360",
+    "[00:20:56] (Skybuild)Possible build located near X440, Y317, Z-376"
+  ],
+  "country": "US",
+  "minecraft_version_reported": "1.21.4"
+}

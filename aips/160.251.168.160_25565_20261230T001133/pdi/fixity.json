@@ -1,0 +1,75 @@
+{
+  "algorithm": "sha256",
+  "content_file": "content/160.251.168.160_25565.zip",
+  "sha256": "4ae1465508e5ed2674b42ce195be5e43d2437fe83075f71659711fb3103d2e2c",
+  "size_bytes": 2911366,
+  "file_count": 13,
+  "content_digest": "a4f1ca0009e432030fb9bbef580c6903ef2de501682021cb4675de0814919ef1",
+  "inventory": [
+    {
+      "path": "entities/r.-1.-1.mca",
+      "size": 86016,
+      "sha256": "8354431282b12245745335fbd21eae720027d525f4c71f588f9961563f959dea"
+    },
+    {
+      "path": "entities/r.-1.0.mca",
+      "size": 118784,
+      "sha256": "d07377963432c3a6611d86d1a9f1f2ea6544b03caf87d7d84c4b84c6c1df62a3"
+    },
+    {
+      "path": "entities/r.0.-1.mca",
+      "size": 106496,
+      "sha256": "3debac86c44f60752a5fa2b1a40f0a22b1c00297ea6e3e7573373ff4e96bbd57"
+    },
+    {
+      "path": "entities/r.0.0.mca",
+      "size": 417792,
+      "sha256": "4b0bd16d87dd7067a285625b09edcfc1247329cff84a2ce48f7b774a17b0b565"
+    },
+    {
+      "path": "level.dat",
+      "size": 1907,
+      "sha256": "2f14257a9ee2d18786c4b9274654137f7232c618d582e68640af8cd281eb9979"
+    },
+    {
+      "path": "region/r.-1.-1.mca",
+      "size": 524288,
+      "sha256": "b0706eb3c4314be186830e21f7e6eb7db9d405b238ff098cd669b4799d318331"
+    },
+    {
+      "path": "region/r.-1.0.mca",
+      "size": 589824,
+      "sha256": "11876fc1ac966a9d936d4d9e64313b34dcfac201fb3404364a029670390c19ff"
+    },
+    {
+      "path": "region/r.0.-1.mca",
+      "size": 905216,
+      "sha256": "4ff1aa3f7b8a6122ecd4e9e48fb873169720c4360be7a1352e25c9cd6a25b6e1"
+    },
+    {
+      "path": "region/r.0.0.mca",
+      "size": 1990656,
+      "sha256": "73e8c17f3ebfd1f06a0c6fc86a96b330eb53e402eab9212bec2c51270641d9d5"
+    },
+    {
+      "path": "session.lock",
+      "size": 3,
+      "sha256": "51643361c79ecaef25a8de802de24f570ba25d9c2df1d22d94fade11b4f466cc"
+    },
+    {
+      "path": "wdl/download.jsonl",
+      "size": 766,
+      "sha256": "1106089284544851dc4c81186b218df57be435eb8cc051ca3cfd3187ac9864ed"
+    },
+    {
+      "path": "wdl/download.md",
+      "size": 807,
+      "sha256": "a9a587335a0ab8e1127665a91e7dd017e3e61fabf1b60c30b87c3894e3e45630"
+    },
+    {
+      "path": "wdl/map-ids",
+      "size": 4,
+      "sha256": "dca65a0318778377fe0c30dc675d769c6eee678f027ff8919d93d33582e5b9f6"
+    }
+  ]
+}

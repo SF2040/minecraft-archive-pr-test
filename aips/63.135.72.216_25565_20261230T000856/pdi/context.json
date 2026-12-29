@@ -1,0 +1,15 @@
+{
+  "why_captured": "Meteor reported a possible player build",
+  "trigger_line": "[00:08:55] [Netty Client IO #1/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y120, Z56 (Block{minecraft:spruce_sign})",
+  "coordinates": {
+    "x": 8,
+    "y": 120,
+    "z": 56
+  },
+  "meteor_messages_during_visit": [
+    "[00:08:55] (List1)Possible build located near X8, Y120, Z56 (Block{minecraft:spruce_sign})",
+    "[00:08:56] (List1)Possible build located near X24, Y123, Z56 (Block{minecraft:spruce_sign})"
+  ],
+  "country": "GB",
+  "minecraft_version_reported": "1.21.4"
+}

@@ -1,0 +1,341 @@
+[00:08:37] [Render thread/INFO]: Connecting to 127.0.0.1, 25568
+[00:08:55] [Render thread/INFO]: [STDOUT]: World seems to be a replay. Not loading Baritone cache.
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Started saving the world in a new thread
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-19 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-18 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-17 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-16 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-15 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [Render thread/INFO]: connection tee installed on the play connection
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-14 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-13 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-12 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-11 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-10 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -9,-9 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-21 because it was cached 167 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-20 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-19 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [Render thread/INFO]: [STDOUT]: Retrying to load Baritone cache
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-18 because it was cached 172 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-17 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-16 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-15 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [Render thread/INFO]: [STDOUT]: Baritone world data dir: <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-14 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-13 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-12 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-11 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-10 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-9 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-8 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -8,-7 because it was cached 167 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-22 because it was cached 167 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-21 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-20 because it was cached 172 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-19 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-18 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-17 because it was cached 176 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-16 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-15 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-14 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-13 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-12 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-11 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-10 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-9 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-8 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-7 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -7,-6 because it was cached 167 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-22 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-21 because it was cached 172 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-20 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-19 because it was cached 176 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-18 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-17 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-7 because it was cached 181 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-6 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -6,-5 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-23 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-22 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-21 because it was cached 172 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-20 because it was cached 176 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-19 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-18 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-6 because it was cached 181 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-5 because it was cached 167 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -5,-4 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-23 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-22 because it was cached 172 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-21 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-20 because it was cached 176 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -4,-3 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-23 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-22 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-21 because it was cached 176 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-20 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -3,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-23 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-22 because it was cached 173 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-21 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -2,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-23 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-22 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-21 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk -1,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Saving region -1,-1 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Saved region successfully
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 0,-23 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 0,-22 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 0,-21 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 0,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 0,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 0,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 1,-23 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 1,-22 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 1,-21 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 1,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 1,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 1,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 2,-23 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 2,-22 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 2,-21 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 2,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 2,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 2,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 3,-23 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 3,-22 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 3,-21 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 3,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 3,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 3,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 4,-23 because it was cached 169 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 4,-22 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 4,-21 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 4,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 4,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 4,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 5,-23 because it was cached 168 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 5,-22 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 5,-21 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 5,-6 because it was cached 181 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 5,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 5,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 5,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 6,-22 because it was cached 172 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 6,-21 because it was cached 177 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 6,-5 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 6,-4 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 6,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 6,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 7,-22 because it was cached 167 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 7,-21 because it was cached 176 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 7,-5 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 7,-4 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 7,-3 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 7,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 8,-21 because it was cached 172 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 8,-6 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 8,-5 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 8,-4 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 8,-3 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 8,-2 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 9,-20 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 9,-8 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 9,-7 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 9,-6 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 9,-5 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 9,-4 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 9,-3 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-19 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-18 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-17 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-16 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-15 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-14 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-13 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-12 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-11 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-10 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-9 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-8 because it was cached 170 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-7 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-6 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-5 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-4 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 10,-3 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-18 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-17 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-16 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-15 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-14 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-13 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-12 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-11 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-10 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-9 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-8 because it was cached 174 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-7 because it was cached 175 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-6 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-5 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 11,-4 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-16 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-15 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-14 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-13 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-12 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-11 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-10 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-9 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-8 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-7 because it was cached 178 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Removing chunk 12,-6 because it was cached 179 seconds ago, and max age is 0
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Saving region 0,-1 to disk <redacted>\baritone\127.0.0.1_25568\minecraft\overworld_384\cache
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: Saved region successfully
+[00:08:55] [pool-4-thread-4/INFO]: [STDOUT]: World save took 57ms
+[00:08:55] [Render thread/INFO]: Loaded 38 advancements
+[00:08:55] [Netty Client IO #1/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X8, Y120, Z56 (Block{minecraft:spruce_sign})
+[00:08:56] [Netty Client IO #1/INFO]: [System] [CHAT] [Meteor] (List1)Possible build located near X24, Y123, Z56 (Block{minecraft:spruce_sign})
+[00:09:01] [Render thread/INFO]: Downloading 63.135.72.216_25565_20261230T000856.
+[00:09:01] [Render thread/INFO]: [System] [CHAT] Downloading 63.135.72.216_25565_20261230T000856.
+[00:09:04] [Render thread/INFO]: [CHAT] [Baritone] > goto 8 120 56
+[00:09:04] [Render thread/INFO]: [CHAT] [Baritone] Going to: GoalBlock{x=8,y=120,z=56}
+[00:09:08] [Render thread/INFO]: [System] [CHAT] <redacted> has made the advancement [Monster Hunter]
+[00:09:08] [Render thread/INFO]: Loaded 41 advancements
+[00:09:10] [Render thread/INFO]: Loaded 42 advancements
+[00:09:12] [Render thread/INFO]: [System] [CHAT] <redacted> was shot by Skeleton
+[00:09:12] [Render thread/INFO]: [CHAT] [Baritone] Death position saved.
+[00:09:12] [Render thread/INFO]: [STDOUT]: FAR AWAY FROM PATH FOR 1 TICKS. Current distance: 22.005681084665387. Threshold: 2.0
+[00:09:55] [Render thread/INFO]: Loaded 42 advancements
+[00:10:00] [Render thread/INFO]: [System] [CHAT] <redacted> was slain by Spider
+[00:10:00] [Render thread/INFO]: [CHAT] [Baritone] Death position saved.
+[00:10:06] [Render thread/INFO]: [CHAT] [Baritone] > explore
+[00:10:06] [Render thread/INFO]: [CHAT] [Baritone] Exploring from GoalXZ{x=-34,z=41}
+[00:10:07] [pool-4-thread-4/INFO]: [STDOUT]: 784256 movements considered
+[00:10:07] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 22054
+[00:10:07] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 56707
+[00:10:07] [pool-4-thread-4/INFO]: [STDOUT]: 70173 nodes per second
+[00:10:07] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 147.63468427168462 blocks
+[00:10:13] [pool-4-thread-4/INFO]: [STDOUT]: 1562250 movements considered
+[00:10:13] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 34796
+[00:10:13] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 105620
+[00:10:13] [pool-4-thread-4/INFO]: [STDOUT]: 194035 nodes per second
+[00:10:13] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 132.64614581660487 blocks
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: 1503815 movements considered
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 32528
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 100776
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: 157511 nodes per second
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 130.3572015655445 blocks
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: 1514194 movements considered
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 30331
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 99005
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: 148344 nodes per second
+[00:10:14] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 129.0929897399545 blocks
+[00:10:15] [pool-4-thread-4/INFO]: [STDOUT]: 1496506 movements considered
+[00:10:15] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 29723
+[00:10:15] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 97593
+[00:10:15] [pool-4-thread-4/INFO]: [STDOUT]: 170496 nodes per second
+[00:10:15] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 129.0929897399545 blocks
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: 1767040 movements considered
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 34308
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 114345
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: 158110 nodes per second
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 124.71166745737946 blocks
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: 1775243 movements considered
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 38613
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 119140
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: 175428 nodes per second
+[00:10:17] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 124.79583326377528 blocks
+[00:10:23] [pool-4-thread-4/INFO]: [STDOUT]: 544145 movements considered
+[00:10:23] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 18041
+[00:10:23] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 42697
+[00:10:23] [pool-4-thread-4/INFO]: [STDOUT]: 177971 nodes per second
+[00:10:23] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 157.57537878742352 blocks
+[00:10:44] [pool-4-thread-4/INFO]: [STDOUT]: 417626 movements considered
+[00:10:44] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 15166
+[00:10:44] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 33831
+[00:10:44] [pool-4-thread-4/INFO]: [STDOUT]: 246584 nodes per second
+[00:10:44] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 139.13302986710238 blocks
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 484363 movements considered
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 16528
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 38096
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 189827 nodes per second
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 147.98986451781082 blocks
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 461398 movements considered
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 16672
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 36958
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 268935 nodes per second
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 153.16331153380042 blocks
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 400678 movements considered
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 15119
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 32661
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 249547 nodes per second
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 152.190669884852 blocks
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 386180 movements considered
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 14556
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 31443
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: 254463 nodes per second
+[00:10:45] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 151.2183851256189 blocks
+[00:10:48] [pool-4-thread-4/INFO]: [STDOUT]: 1285475 movements considered
+[00:10:48] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 30558
+[00:10:48] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 87976
+[00:10:48] [pool-4-thread-4/INFO]: [STDOUT]: 218857 nodes per second
+[00:10:48] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 107.00467279516349 blocks
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: 1261913 movements considered
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 29579
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 85926
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: 192496 nodes per second
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 107.00467279516349 blocks
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: 1261913 movements considered
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 29579
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 85926
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: 197806 nodes per second
+[00:10:49] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 107.00467279516349 blocks
+[00:10:58] [pool-4-thread-4/INFO]: [STDOUT]: 482389 movements considered
+[00:10:58] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 18175
+[00:10:58] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 39939
+[00:10:58] [pool-4-thread-4/INFO]: [STDOUT]: 235817 nodes per second
+[00:10:58] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 158.22136391777187 blocks
+[00:11:05] [pool-4-thread-4/INFO]: [STDOUT]: 459206 movements considered
+[00:11:05] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 16198
+[00:11:05] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 36773
+[00:11:05] [pool-4-thread-4/INFO]: [STDOUT]: 254609 nodes per second
+[00:11:05] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 129.84221193433206 blocks
+[00:11:06] [pool-4-thread-4/INFO]: [STDOUT]: 741930 movements considered
+[00:11:06] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 23047
+[00:11:06] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 56335
+[00:11:06] [pool-4-thread-4/INFO]: [STDOUT]: 212132 nodes per second
+[00:11:06] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 131.5864734689702 blocks
+[00:11:09] [Render thread/INFO]: Saving...
+[00:11:09] [Render thread/INFO]: [System] [CHAT] Saving...
+[00:11:09] [Render thread/INFO]: entity capture: received 609 spawn packets; wrote 407 reconstructed roots (+0 nested passengers); dropped 0 uncaptured + 4 sink-refused + 0 create-fail + 0 encode-fail + 0 flush-loss + 0 abandoned by a failed drain + 0 held for another dimension; primed 7 written (0 sink-refused, 0 encode-fail, 0 flush-loss); left out 6 killed + 0 ended projectiles + 8 picked up + 1 picked up late + 0 at a hopper + 0 merged into a stack + 0 despawning mobs out of view during a stay; 183 not written as a root (reload/id-reuse churn, not loss); 0 skipped at the entity memory budget (lost)
+[00:11:09] [Render thread/INFO]: entity removal rules: polled 1284 stream events, 0 failed, 0 hopper checks given up, 0 cart waits given up, 0 stacks restored, in 72 ms
+[00:11:09] [Render thread/INFO]: entity store: peak 275 copies, 179 replaced by a newer record; keep-hot pass 0.03 ms mean and 3.43 ms worst over 2564 ticks; 555 MB of heap in use of 2048 MB
+[00:11:09] [Render thread/INFO]: finish: the live client state was read 9 ms in, the entity drain and flush finished 49 ms in
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: 1436460 movements considered
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 36639
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 101231
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: 155847 nodes per second
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 129.0 blocks
+[00:11:10] [wdl-save-writer/INFO]: ran the finalize: the level.dat write took 7 ms and the remaining steps 62 ms
+[00:11:10] [Render thread/INFO]: Downloaded 63.135.72.216_25565_20261230T000856: chunks 492, entities 418, containers 0 in 2:08.
+[00:11:10] [Render thread/INFO]: [System] [CHAT] Downloaded 63.135.72.216_25565_20261230T000856: chunks 492, entities 418, containers 0 in 2:08.
+[00:11:10] [Render thread/INFO]: Saved to 63.135.72.216_25565_20261230T000856. (click to open save folder) <<redacted>\saves\63.135.72.216_25565_20261230T000856>
+[00:11:10] [Render thread/INFO]: [System] [CHAT] Saved to 63.135.72.216_25565_20261230T000856. (click to open save folder)
+[00:11:10] [Render thread/INFO]: saved 492 chunks (492 new, 0 re-captured, 0 failed), 159 entity-chunks (0 failed, 0 carried forward on re-flush, 0 recovered from an earlier download), 0 containers, 0 lecterns, 0 villager trades (0 client-invented trade lists dropped) to 63.135.72.216_25565_20261230T000856
+[00:11:10] [Render thread/INFO]: counted capture losses for 63.135.72.216_25565_20261230T000856: 0 chunk captures, 0 maps, 0 map remaps, 0 idcounts, 0 map manifest, 0 block containers, 0 entity containers, 0 container vehicles, 0 villager trades, 0 predicted interactions, 0 structural entities, 0 skipped entities, 0 resumed mounts, 0 player records, 0 finish steps
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: 1469952 movements considered
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: Open set size: 35022
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: PathNode map size: 101685
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: 133632 nodes per second
+[00:11:10] [pool-4-thread-4/INFO]: [STDOUT]: Path goes for 30.692018506445613 blocks
+[00:11:13] [Netty Client IO #1/ERROR]: Negative index in crash report handler (13/21)
+[00:11:13] [Render thread/INFO]: Saving
+[00:11:13] [Render thread/INFO]: Saved in 62 milliseconds.
+[00:11:13] [Render thread/WARN]: Client disconnected with reason: Internal Exception: java.net.SocketException: Connection reset

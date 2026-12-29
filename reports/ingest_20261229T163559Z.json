@@ -1,0 +1,232 @@
+{
+  "run_utc": "2026-12-29T16:35:59.926119+00:00",
+  "saves": "saves",
+  "log_files": [
+    "2026-12-18-1.log.gz",
+    "2026-12-18-2.log.gz",
+    "2026-12-18-3.log.gz",
+    "2026-12-18-4.log.gz",
+    "2026-12-29-1.log.gz",
+    "2026-12-29-2.log.gz",
+    "latest.log"
+  ],
+  "archival_log_visits": 10,
+  "skipped_not_server_worlds": 1,
+  "worlds": [
+    {
+      "world": "136.61.117.15_25565_20261230T002040",
+      "source": "folder 136.61.117.15_25565_20261230T002040",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "2580114 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "download_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_failed_chunks_in_log",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "mod_reported_no_losses",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_world_name",
+      "outcome": "ingested as 136.61.117.15_25565_20261230T002040",
+      "aip_id": "136.61.117.15_25565_20261230T002040",
+      "notes": [
+        "Minecraft joined through ViaProxy on the same PC, so the log and the mod's files name the server as 127.0.0.1:25568; the real address is from the folder name and archival_log.txt"
+      ]
+    },
+    {
+      "world": "160.251.168.160_25565_20261230T001133",
+      "source": "folder 160.251.168.160_25565_20261230T001133",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "2911366 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "download_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_failed_chunks_in_log",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "mod_reported_no_losses",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_world_name",
+      "outcome": "ingested as 160.251.168.160_25565_20261230T001133",
+      "aip_id": "160.251.168.160_25565_20261230T001133",
+      "notes": [
+        "Minecraft joined through ViaProxy on the same PC, so the log and the mod's files name the server as 127.0.0.1:25568; the real address is from the folder name and archival_log.txt"
+      ]
+    },
+    {
+      "world": "63.135.72.216_25565_20261230T000856",
+      "source": "folder 63.135.72.216_25565_20261230T000856",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "3921099 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "download_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_failed_chunks_in_log",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "mod_reported_no_losses",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_world_name",
+      "outcome": "ingested as 63.135.72.216_25565_20261230T000856",
+      "aip_id": "63.135.72.216_25565_20261230T000856",
+      "notes": [
+        "Minecraft joined through ViaProxy on the same PC, so the log and the mod's files name the server as 127.0.0.1:25568; the real address is from the folder name and archival_log.txt"
+      ]
+    },
+    {
+      "world": "77.68.81.46_25565_20261230T001436",
+      "source": "folder 77.68.81.46_25565_20261230T001436",
+      "qa_status": "complete",
+      "checks": [
+        {
+          "check": "zip_integrity",
+          "ok": true,
+          "detail": "all members readable"
+        },
+        {
+          "check": "level_dat_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "region_data_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "under_github_file_limit",
+          "ok": true,
+          "detail": "2909373 bytes"
+        },
+        {
+          "check": "capture_metadata_present",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "download_reported_saved",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "no_failed_chunks_in_log",
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": "mod_reported_no_losses",
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "archival_log_match": "matched_by_world_name",
+      "outcome": "ingested as 77.68.81.46_25565_20261230T001436",
+      "aip_id": "77.68.81.46_25565_20261230T001436",
+      "notes": [
+        "Minecraft joined through ViaProxy on the same PC, so the log and the mod's files name the server as 127.0.0.1:25568; the real address is from the folder name and archival_log.txt"
+      ]
+    }
+  ],
+  "summary": {
+    "complete": 4
+  }
+}
